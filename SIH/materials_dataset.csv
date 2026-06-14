@@ -1,0 +1,147 @@
+Material,Primary GWP (kg CO2/kg),Primary CED (kWh/kg),Secondary GWP (kg CO2/kg),Secondary CED (kWh/kg),air_impact,soil_impact,water_impact,climate_impact,no_of_times_can_be_recycled,majority_used_field,carbon_emissions_in_field,social_impact_category,economic_impact_multiplier
+Aluminum,11.5,47.2,0.8,2.4,8.1,0.7,15.0,0.04,6,Transportation,11.5,Moderate,2.5
+Copper,3.0,17.5,0.6,3.5,0.02,0.3,20.0,0.01,19,Electrical/Electronics,3.0,Low,2.0
+Iron/Steel,2.0,7.8,0.4,1.6,2.3,0.6,5.0,0.01,14,Construction,2.0,Low,2.5
+Zinc,6.0,14.2,1.2,2.8,1.1,22.7,80.0,0.02,10,Construction (Galvanizing),6.0,Moderate,1.8
+Lead,3.5,9.8,0.7,2.0,153.0,0.4,95.0,0.01,7,Batteries/Energy Storage,3.5,High,1.5
+Nickel,7.5,19.3,1.5,3.9,167.3,3311.0,60.0,0.03,20,Alloys/Stainless Steel,7.5,High,1.8
+Tin,8.0,15.1,1.6,3.0,5.0,10.0,25.0,0.03,6,Electronics (Soldering),8.0,Moderate,1.5
+Chromium,3.2,16.9,0.6,3.4,4.0,8.0,18.0,0.01,18,Stainless Steel,3.2,Moderate,1.8
+Manganese,2.5,9.2,0.5,1.8,3.0,5.0,10.0,0.01,10,Steel Production,2.5,Low,1.8
+Cobalt,15.0,43.3,3.0,8.7,50.0,200.0,40.0,0.05,10,Batteries,15.0,High,1.7
+Titanium,10.5,33.9,2.1,6.8,6.0,12.0,15.0,0.04,20,Aerospace,10.5,Moderate,2.0
+Magnesium,25.0,64.5,5.0,12.9,10.0,20.0,30.0,0.09,3,Automotive,25.0,Moderate,1.8
+Silicon,5.0,10.7,1.0,2.1,2.5,4.0,8.0,0.02,7,Electronics,5.0,Moderate,1.5
+Gold,8500.0,16125.0,53.0,228.0,100.0,100.0,100.0,30.72,2,Electronics/Jewelry,8500.0,High,1.2
+Silver,110.0,208.0,10.0,30.0,20.0,30.0,50.0,0.4,20,Electronics/Jewelry,110.0,High,1.3
+Platinum,20000.0,76000.0,400.0,15200.0,80.0,70.0,90.0,72.28,1,Automotive (Catalysts),20000.0,High,1.2
+Tungsten,5.0,11.7,1.0,2.3,3.5,6.0,12.0,0.02,11,Manufacturing (Tools),5.0,Low,1.5
+Molybdenum,11.0,86.1,2.2,17.2,15.0,25.0,20.0,0.04,5,Alloys,11.0,Moderate,1.5
+Vanadium,27.5,43.1,5.5,8.6,40.0,50.0,35.0,0.1,1,Steel Alloys,27.5,Moderate,1.4
+Cadmium,5.5,34.4,1.1,6.9,12.0,60.0,85.0,0.02,20,Batteries,5.5,High,1.3
+Lithium,10.2,18.5,2.0,3.7,7.0,15.0,25.0,0.04,0,Batteries,10.2,Moderate,1.7
+Palladium,15000.0,13134.0,300.0,2627.0,70.0,60.0,80.0,54.2,11,Automotive (Catalysts),15000.0,High,1.2
+Rhodium,21000.0,15670.0,420.0,3134.0,75.0,65.0,85.0,75.86,11,Automotive (Catalysts),21000.0,High,1.2
+Indium,22.0,236.8,4.4,47.4,30.0,40.0,45.0,0.08,16,Electronics (Displays),22.0,Moderate,1.3
+Niobium,10.5,64.6,2.1,12.9,8.0,16.0,18.0,0.04,9,Alloys (Aerospace),10.5,Moderate,1.5
+Tantalum,55.0,42.7,11.0,8.5,25.0,35.0,40.0,0.2,15,Electronics (Capacitors),55.0,Moderate,1.3
+Beryllium,38.5,86.1,7.7,17.2,18.0,28.0,30.0,0.14,14,Aerospace,38.5,High,1.4
+Antimony,6.1,43.1,1.2,8.6,4.5,8.5,22.0,0.02,14,Flame Retardants,6.1,Moderate,1.3
+Bismuth,3.3,12.9,0.7,2.6,2.0,3.0,6.0,0.01,18,Pharmaceuticals,3.3,Low,1.2
+Gallium,19.9,172.3,4.0,34.5,12.0,20.0,28.0,0.07,11,Electronics (Semiconductors),19.9,Moderate,1.3
+Mercury,22.7,26.2,4.5,5.2,10.0,18.0,35.0,0.08,19,Industrial Processes,22.7,High,1.2
+Tellurium,110.5,215.2,22.1,43.0,35.0,45.0,50.0,0.4,2,Solar Panels,110.5,High,1.3
+Selenium,5.5,129.1,1.1,25.8,3.0,5.0,12.0,0.02,4,Electronics,5.5,Moderate,1.3
+Germanium,10.0,193.8,2.0,38.8,8.5,14.0,20.0,0.04,18,Electronics (Semiconductors),10.0,Moderate,1.3
+Arsenic,22.1,21.5,4.4,4.3,15.0,25.0,40.0,0.08,6,Industrial Applications,22.1,High,1.2
+Hafnium,331.7,138.4,66.3,27.7,45.0,55.0,55.0,1.2,20,Industrial Applications,331.7,High,1.2
+Zirconium,6.4,52.3,1.3,10.5,4.0,7.0,10.0,0.02,8,Industrial Applications,6.4,Moderate,1.3
+Yttrium,27.6,150.8,5.5,30.2,16.0,26.0,30.0,0.1,6,Electronics/Automotive (Magnets),27.6,Moderate,1.3
+Scandium,49.8,215.2,10.0,43.0,22.0,32.0,35.0,0.18,17,Electronics/Automotive (Magnets),49.8,Moderate,1.3
+Lanthanum,13.3,129.1,2.7,25.8,9.0,17.0,22.0,0.05,3,Electronics/Automotive (Magnets),13.3,Moderate,1.3
+Cerium,11.1,120.0,2.2,24.0,7.5,13.0,18.0,0.04,13,Electronics/Automotive (Magnets),11.1,Moderate,1.3
+Praseodymium,16.6,137.5,3.3,27.5,11.0,19.0,25.0,0.06,17,Electronics/Automotive (Magnets),16.6,Moderate,1.3
+Neodymium,18.8,146.1,3.8,29.2,12.5,21.0,28.0,0.07,8,Electronics/Automotive (Magnets),18.8,Moderate,1.3
+Promethium,50.0,200.0,10.0,40.0,20.0,30.0,40.0,0.18,20,Electronics/Automotive (Magnets),50.0,Moderate,1.3
+Samarium,22.1,155.0,4.4,31.0,13.0,22.0,30.0,0.08,1,Electronics/Automotive (Magnets),22.1,Moderate,1.3
+Europium,110.5,163.7,22.1,32.7,40.0,50.0,60.0,0.4,19,Electronics/Automotive (Magnets),110.5,High,1.3
+Gadolinium,49.8,172.3,10.0,34.5,23.0,33.0,38.0,0.18,14,Electronics/Automotive (Magnets),49.8,Moderate,1.3
+Terbium,77.5,181.4,15.5,36.3,30.0,40.0,45.0,0.28,6,Electronics/Automotive (Magnets),77.5,High,1.3
+Dysprosium,71.9,190.6,14.4,38.1,28.0,38.0,42.0,0.26,11,Electronics/Automotive (Magnets),71.9,High,1.3
+Holmium,88.5,200.1,17.7,40.0,35.0,45.0,50.0,0.32,7,Electronics/Automotive (Magnets),88.5,High,1.3
+Erbium,83.0,209.1,16.6,41.8,32.0,42.0,48.0,0.3,14,Electronics/Automotive (Magnets),83.0,High,1.3
+Thulium,99.6,218.4,19.9,43.7,38.0,48.0,55.0,0.36,2,Electronics/Automotive (Magnets),99.6,High,1.3
+Ytterbium,94.1,227.7,18.8,45.5,36.0,46.0,52.0,0.34,13,Electronics/Automotive (Magnets),94.1,High,1.3
+Lutetium,132.8,237.0,26.6,47.4,45.0,55.0,60.0,0.48,16,Electronics/Automotive (Magnets),132.8,High,1.3
+Rhenium,442.7,184.6,88.5,36.9,60.0,70.0,70.0,1.6,3,Industrial Applications,442.7,High,1.2
+Osmium,27678.0,13831.0,5536.0,2766.0,90.0,90.0,95.0,100.0,17,Industrial Applications,27678.0,High,1.1
+Iridium,23300.0,16877.0,4660.0,3375.0,85.0,85.0,92.0,84.18,7,Industrial Applications,23300.0,High,1.1
+Ruthenium,23333.0,16822.0,4667.0,3364.0,86.0,86.0,93.0,84.31,3,Industrial Applications,23333.0,High,1.1
+Technetium,775.0,1052.0,155.0,210.0,25.0,35.0,40.0,2.8,1,Industrial Applications,775.0,High,1.1
+Uranium,110.7,55.4,22.1,11.1,30.0,40.0,50.0,0.4,5,Industrial Applications,110.7,High,1.2
+Thorium,16.6,13.9,3.3,2.8,5.0,10.0,15.0,0.06,9,Industrial Applications,16.6,Moderate,1.2
+Radium,885.3,369.2,177.1,73.8,50.0,60.0,65.0,3.2,3,Industrial Applications,885.3,High,1.1
+Actinium,997.0,400.0,199.4,80.0,55.0,65.0,70.0,3.6,17,Industrial Applications,997.0,High,1.1
+Protactinium,1218.4,466.6,243.7,92.3,60.0,70.0,75.0,4.4,11,Industrial Applications,1218.4,High,1.1
+Francium,2214.3,923.1,442.9,184.6,70.0,80.0,85.0,8.0,1,Industrial Applications,2214.3,High,1.1
+Radon,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.0,9,Industrial Applications,0.1,Low,1.0
+Calcium,1.7,4.3,0.3,0.9,1.0,2.0,3.0,0.01,3,Industrial Applications,1.7,Low,1.2
+Strontium,3.3,12.9,0.7,2.6,2.0,3.0,5.0,0.01,13,Industrial Applications,3.3,Low,1.2
+Barium,3.9,10.7,0.8,2.1,2.5,4.0,6.0,0.01,15,Industrial Applications,3.9,Low,1.2
+Potassium,4.6,4.6,0.9,0.9,3.0,5.0,7.0,0.02,14,Industrial Applications,4.6,Low,1.2
+Sodium,3.9,3.7,0.8,0.7,2.5,4.0,6.0,0.01,7,Industrial Applications,3.9,Low,1.2
+Cesium,27.6,20.0,5.5,4.0,15.0,25.0,30.0,0.1,13,Industrial Applications,27.6,Moderate,1.2
+Rubidium,22.1,16.9,4.4,3.4,12.0,20.0,25.0,0.08,7,Industrial Applications,22.1,Moderate,1.2
+Iron,2.0,7.8,0.4,1.6,2.3,0.6,5.0,0.01,20,Construction,2.0,Low,2.5
+Bronze,4.4,6.2,0.9,1.2,3.0,5.0,8.0,0.02,15,Marine/Art,4.4,Low,1.5
+Stainless Steel,2.8,2.1,0.6,0.5,2.5,4.0,7.0,0.01,12,Construction,2.8,Low,2.5
+Tool Steel,2.9,2.3,0.6,0.5,2.6,4.2,7.5,0.01,17,Manufacturing,2.9,Low,2.0
+Brass,3.3,5.5,0.7,1.1,2.2,3.8,6.5,0.01,14,Plumbing,3.3,Low,1.8
+Magnesium Alloy,6.6,7.6,1.3,1.5,5.0,10.0,15.0,0.02,20,Automotive,6.6,Moderate,1.8
+Nickel Alloy,7.7,10.7,1.5,2.1,10.0,20.0,25.0,0.03,12,Alloys/Stainless Steel,7.7,Moderate,1.8
+Chromium Alloy,2.8,3.7,0.6,0.7,3.0,5.0,8.0,0.01,8,Stainless Steel,2.8,Moderate,1.8
+Aluminum Alloy,9.9,16.9,2.0,3.4,7.0,12.0,20.0,0.04,14,Transportation,9.9,Moderate,2.5
+Titanium Alloy,9.9,46.2,2.0,9.2,6.5,13.0,18.0,0.04,12,Aerospace,9.9,Moderate,2.0
+Copper Alloy,3.3,4.9,0.7,1.0,2.0,3.5,7.0,0.01,0,Electrical/Electronics,3.3,Low,2.0
+Zinc Alloy,4.4,6.2,0.9,1.2,2.5,25.0,82.0,0.02,6,Construction (Galvanizing),4.4,Moderate,1.8
+Lead Alloy,2.2,1.9,0.4,0.4,100.0,0.5,97.0,0.01,8,Batteries/Energy Storage,2.2,High,1.5
+Tin Alloy,12.2,12.9,2.4,2.6,6.0,12.0,28.0,0.04,0,Electronics (Soldering),12.2,Moderate,1.5
+Cobalt Alloy,26.6,11.7,5.3,2.3,55.0,220.0,65.0,0.1,11,Batteries,26.6,High,1.7
+Tungsten Alloy,5.5,12.9,1.1,2.6,4.0,7.0,13.0,0.02,7,Manufacturing (Tools),5.5,Low,1.5
+Molybdenum Alloy,6.6,3.7,1.3,0.7,16.0,26.0,22.0,0.02,10,Alloys,6.6,Moderate,1.5
+Vanadium Alloy,3.9,36.9,0.8,7.4,45.0,55.0,40.0,0.01,18,Steel Alloys,3.9,Moderate,1.4
+Lithium Alloy,17.7,16.9,3.5,3.4,8.0,16.0,27.0,0.06,16,Batteries,17.7,Moderate,1.7
+Indium Alloy,143.8,23.0,28.8,4.6,35.0,45.0,50.0,0.52,7,Electronics (Displays),143.8,Moderate,1.3
+Niobium Alloy,7.7,13.9,1.5,2.8,9.0,18.0,20.0,0.03,2,Alloys (Aerospace),7.7,Moderate,1.5
+Tantalum Alloy,60.8,44.6,12.2,8.9,30.0,40.0,45.0,0.22,2,Electronics (Capacitors),60.8,Moderate,1.3
+Beryllium Alloy,24.3,92.3,4.9,18.5,20.0,30.0,35.0,0.09,0,Aerospace,24.3,High,1.4
+Antimony Alloy,12.2,9.2,2.4,1.8,5.5,10.0,25.0,0.04,4,Flame Retardants,12.2,Moderate,1.3
+Bismuth Alloy,6.1,4.6,1.2,0.9,3.0,5.0,8.0,0.02,9,Pharmaceuticals,6.1,Low,1.2
+Gallium Alloy,116.2,44.6,23.2,8.9,15.0,25.0,32.0,0.42,6,Electronics (Semiconductors),116.2,Moderate,1.3
+Mercury Alloy,24.3,27.7,4.9,5.5,12.0,22.0,40.0,0.09,8,Industrial Processes,24.3,High,1.2
+Tellurium Alloy,55.3,40.0,11.1,8.0,40.0,50.0,55.0,0.2,6,Solar Panels,55.3,High,1.3
+Selenium Alloy,14.4,13.9,2.9,2.8,4.0,6.0,15.0,0.05,8,Electronics,14.4,Moderate,1.3
+Germanium Alloy,177.1,64.6,35.4,12.9,10.0,18.0,25.0,0.64,7,Electronics (Semiconductors),177.1,Moderate,1.3
+Arsenic Alloy,10.0,8.6,2.0,1.7,20.0,30.0,45.0,0.04,11,Industrial Applications,10.0,High,1.2
+Hafnium Alloy,354.3,147.6,70.9,29.5,50.0,60.0,60.0,1.28,1,Industrial Applications,354.3,High,1.2
+Zirconium Alloy,177.1,83.1,35.4,16.6,5.0,8.0,12.0,0.64,0,Industrial Applications,177.1,Moderate,1.2
+Yttrium Alloy,94.1,33.9,18.8,6.8,20.0,30.0,35.0,0.34,15,Electronics/Automotive (Magnets),94.1,Moderate,1.3
+Scandium Alloy,575.3,230.8,115.1,46.2,25.0,35.0,40.0,2.08,4,Electronics/Automotive (Magnets),575.3,Moderate,1.3
+Lanthanum Alloy,29.9,20.0,6.0,4.0,12.0,20.0,28.0,0.11,2,Electronics/Automotive (Magnets),29.9,Moderate,1.3
+Cerium Alloy,26.6,18.5,5.3,3.7,10.0,18.0,25.0,0.1,11,Electronics/Automotive (Magnets),26.6,Moderate,1.3
+Praseodymium Alloy,42.1,26.1,8.4,5.2,15.0,25.0,32.0,0.15,7,Electronics/Automotive (Magnets),42.1,Moderate,1.3
+Neodymium Alloy,47.6,29.2,9.5,5.8,17.0,27.0,35.0,0.17,2,Electronics/Automotive (Magnets),47.6,Moderate,1.3
+Samarium Alloy,35.4,23.0,7.1,4.6,16.0,26.0,33.0,0.13,0,Electronics/Automotive (Magnets),35.4,Moderate,1.3
+Europium Alloy,64.2,35.4,12.8,7.1,45.0,55.0,65.0,0.23,2,Electronics/Automotive (Magnets),64.2,High,1.3
+Gadolinium Alloy,53.2,30.8,10.6,6.2,25.0,35.0,40.0,0.19,4,Electronics/Automotive (Magnets),53.2,Moderate,1.3
+Terbium Alloy,83.0,46.2,16.6,9.2,35.0,45.0,50.0,0.3,14,Electronics/Automotive (Magnets),83.0,High,1.3
+Dysprosium Alloy,77.5,43.1,15.5,8.6,32.0,42.0,48.0,0.28,13,Electronics/Automotive (Magnets),77.5,High,1.3
+Holmium Alloy,94.1,52.3,18.8,10.5,40.0,50.0,55.0,0.34,2,Electronics/Automotive (Magnets),94.1,High,1.3
+Erbium Alloy,88.5,49.2,17.7,9.8,38.0,48.0,52.0,0.32,0,Electronics/Automotive (Magnets),88.5,High,1.3
+Thulium Alloy,105.2,58.5,21.0,11.7,45.0,55.0,60.0,0.38,4,Electronics/Automotive (Magnets),105.2,High,1.3
+Ytterbium Alloy,99.6,55.4,19.9,11.1,42.0,52.0,58.0,0.36,13,Electronics/Automotive (Magnets),99.6,High,1.3
+Lutetium Alloy,143.8,70.8,28.8,14.2,50.0,60.0,65.0,0.52,6,Electronics/Automotive (Magnets),143.8,High,1.3
+Rhenium Alloy,465.0,193.8,93.0,38.8,65.0,75.0,75.0,1.68,8,Industrial Applications,465.0,High,1.2
+Osmium Alloy,28765.0,14152.0,5753.0,2830.0,95.0,95.0,98.0,103.9,14,Industrial Applications,28765.0,High,1.1
+Iridium Alloy,34306.0,17200.0,6861.0,3440.0,92.0,92.0,96.0,123.99,14,Industrial Applications,34306.0,High,1.1
+Ruthenium Alloy,17714.0,8618.0,3543.0,1724.0,88.0,88.0,94.0,64.03,9,Industrial Applications,17714.0,High,1.1
+Technetium Alloy,830.0,1107.0,166.0,221.0,30.0,40.0,45.0,3.0,12,Industrial Applications,830.0,High,1.1
+Uranium Alloy,121.8,61.6,24.4,12.3,35.0,45.0,55.0,0.44,18,Industrial Applications,121.8,High,1.2
+Thorium Alloy,17.7,15.4,3.5,3.1,6.0,12.0,18.0,0.06,6,Industrial Applications,17.7,Moderate,1.2
+Aluminum (primary virgin),12.8,60.6,0.8,2.4,8.5,0.8,16.0,0.05,16,Transportation,12.8,Moderate,2.5
+Steel (primary virgin),2.9,9.8,0.4,1.6,2.5,0.7,6.0,0.01,19,Construction,2.9,Low,2.5
+Copper (primary virgin),3.8,15.8,0.6,3.5,0.03,0.4,22.0,0.01,3,Electrical/Electronics,3.8,Low,2.0
+Zinc (primary),6.0,14.2,1.2,2.8,1.1,22.7,80.0,0.02,4,Construction (Galvanizing),6.0,Moderate,1.8
+Lead (primary),3.5,9.8,0.7,2.0,153.0,0.4,95.0,0.01,6,Batteries/Energy Storage,3.5,High,1.5
+Nickel (primary),7.5,19.3,1.5,3.9,167.3,3311.0,60.0,0.03,12,Alloys/Stainless Steel,7.5,High,1.8
+Tin (primary),8.0,15.1,1.6,3.0,5.0,10.0,25.0,0.03,14,Electronics (Soldering),8.0,Moderate,1.5
+Titanium (primary),10.5,33.9,2.1,6.8,6.0,12.0,15.0,0.04,10,Aerospace,10.5,Moderate,2.0
+Magnesium (primary),25.0,64.5,5.0,12.9,10.0,20.0,30.0,0.09,3,Automotive,25.0,Moderate,1.8
+Concrete,0.15,0.8,0.08,0.4,3.0,15.0,10.0,0.01,3,Construction,0.15,Moderate,3.0
+Cement,0.92,5.5,0.5,3.0,20.0,5.0,30.0,0.05,1,Construction,0.92,Moderate,3.0
+Sand,0.02,0.1,0.01,0.05,1.0,40.0,5.0,0.001,5,Construction,0.02,Moderate,2.0
+Fired Clay Bricks,0.48,1.5,0.1,0.3,10.0,5.0,5.0,0.002,10,Construction,0.48,Moderate,1.8
+Urea Nitrogen,1.7,12.0,0.0,0.0,10.0,20.0,50.0,0.006,0,Agriculture,1.7,Moderate,1.8
+Diammonium Phosphate Fertilizer,1.7,8.0,0.0,0.0,8.0,15.0,40.0,0.006,0,Agriculture,1.7,Moderate,1.8
+Agricultural Lime,0.05,0.2,0.01,0.04,1.0,2.0,3.0,0.0002,3,Agriculture,0.05,Low,1.5
+Muriate of Potash Fertilizer,0.2,2.0,0.04,0.4,2.0,5.0,10.0,0.001,0,Agriculture,0.2,Moderate,1.8
